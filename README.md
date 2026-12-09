@@ -13,6 +13,9 @@ vpn.sh is a shell script to simplify OpenConnect VPN client experience.
 
 ## Usage
 
+`sudo` is required because OpenConnect needs root privileges to create the TUN network device, and the routing script
+needs them to modify system network routes.
+
 Run `sudo vpn --help` to list the available commands.
 
 | Command | Description |
